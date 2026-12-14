@@ -1,6 +1,6 @@
 ### Hey, I'm Kajetan (`@Kajpio`)
 
-**k8s for the win — I like clusters.**  
+**Clusters all the way.**  
 I build cloud & cluster infrastructure, ML systems, and lightweight dev tools (from macOS shortcuts to tmux workflows).
 
 [![Portfolio](https://img.shields.io/badge/kajetan.is--a.dev-111827?style=flat-square&logo=safari&logoColor=white)](https://kajetan.is-a.dev)
